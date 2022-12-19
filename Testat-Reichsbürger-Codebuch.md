@@ -17,7 +17,6 @@ _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
 **nodelist**|
- | 
 **id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
 **name**| Name oder Bezeichnung des Knotens.
 **type**| definiert ob der jeweilige Knoten eine Person oder Organisation ist.
