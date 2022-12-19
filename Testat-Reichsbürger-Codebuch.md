@@ -3,8 +3,7 @@
 CODEBUCH - Reichsbürger-Netzwerk |  
 -- | --
   |  
-Wert | Kommentar
-edgelist | Grundregel: Die Edgelist darf pro Spalte immer nur einen Wert enthalten. Bis auf die ID idealerweise numerisch codiert (als Zahl).
+**edgelist**|
 **from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
 **to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
 **relation** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen.
