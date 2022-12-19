@@ -5,7 +5,9 @@ CODEBUCH - Reichsbürger-Netzwerk |  
 -- | --
   |  
 **Wert**| **Kommentar**
+  |  
 **edgelist**
+  |  
 **from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
 **to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
 **relation** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen.
@@ -19,6 +21,7 @@ _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
 **nodelist**
+  |  
 **id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
 **name** | Name oder Bezeichnung des Knotens.
 **type** | definiert den Beruf der Personen bzw. die Art der Organisationen
