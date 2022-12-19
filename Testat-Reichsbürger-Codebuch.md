@@ -13,16 +13,16 @@ _Mit-Anführer_ | Hohe Rolle in der Organisation
 _Kollegen_ | Zusammenarbeit in Organisation
 _Mitgründer_ | Mitbegründer einer Organisation
 _Angestellter_ | Beziehung in Angestellten- bzw. anstellungsähnlichem Verhältnis
-_Partner _| Liebesbeziehung
+_Partner_| Liebesbeziehung
 _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
-**nodelist **
+**nodelist**
 **id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
 **name** | Name oder Bezeichnung des Knotens.
 **type** | definiert den Beruf der Personen bzw. die Art der Organisationen
 **sector** | definiert das gesellschaftliche Teilsystem wozu der Beruf bzw. die Organisation zuzuordnen ist.
-**NA**| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus..
+**NA**| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus.
   |  
   |  
 
