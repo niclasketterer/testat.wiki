@@ -1,9 +1,9 @@
 <google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-<google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
-CODEBUCH - Reichsbürger-Netzwerk |   |  
--- | -- | --
-
+CODEBUCH - Reichsbürger-Netzwerk |  
+-- | --
+  |  
+Wert | Kommentar
 **edgelist**
 **from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
 **to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
