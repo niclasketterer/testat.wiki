@@ -2,7 +2,7 @@
 
 
 CODEBUCH - Reichsbürger-Netzwerk |  
--- | --
+ | 
   |  
 **Wert**| **Kommentar**
   |  
@@ -20,8 +20,8 @@ _Partner_| Liebesbeziehung
 _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
-**nodelist**| Grundregel: die IDs der Nodelist müssen mit den IDs der Edgelist komplett übereinstimmen. Ausprägungen der Attribute in der Regel numerisch definieren.
--- | --
+**nodelist**|
+ | 
 **id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
 **name**| Name oder Bezeichnung des Knotens.
 **type**| definiert ob der jeweilige Knoten eine Person oder Organisation ist.
