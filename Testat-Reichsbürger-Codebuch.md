@@ -19,12 +19,13 @@ _Partner_| Liebesbeziehung
 _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
-**nodelist**
+**nodelist**| Grundregel: die IDs der Nodelist müssen mit den IDs der Edgelist komplett übereinstimmen. Ausprägungen der Attribute in der Regel numerisch definieren.
+-- | --
 **id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
-**name** | Name oder Bezeichnung des Knotens.
-**type** | definiert den Beruf der Personen bzw. die Art der Organisationen
-**sector** | definiert das gesellschaftliche Teilsystem wozu der Beruf bzw. die Organisation zuzuordnen ist.
+**name**| Name oder Bezeichnung des Knotens.
+**type**| definiert ob der jeweilige Knoten eine Person oder Organisation ist.
+**sector**| definiert das gesellschaftliche Teilsystem wozu der Beruf bzw. die Organisation zuzuordnen ist.
 **NA**| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus.
   |  
-  |  
+
 
