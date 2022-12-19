@@ -21,7 +21,6 @@ _Ex-Partner_ | ehemalige Liebesbeziehung
 **name**| Name oder Bezeichnung des Knotens.
 **type**| definiert ob der jeweilige Knoten eine Person oder Organisation ist.
 **sector**| definiert das gesellschaftliche Teilsystem wozu der Beruf bzw. die Organisation zuzuordnen ist.
-**NA**| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus.
   |  
 
 
