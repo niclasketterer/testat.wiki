@@ -4,11 +4,11 @@
 CODEBUCH - Reichsbürger-Netzwerk |  
 -- | --
   |  
-Wert | Kommentar
+**Wert**| **Kommentar**
 **edgelist**
-**from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
-**to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
-**relation** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen
+**from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
+**to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel.
+**relation** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen.
 _Anführer_ | Chefrolle in der Organisation
 _Mit-Anführer_ | Hohe Rolle in der Organisation
 _Kollegen_ | Zusammenarbeit in Organisation
