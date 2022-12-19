@@ -5,9 +5,9 @@
   |  
 Wert | Kommentar
 **edgelist**
-**_from_ **| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
-**_to _**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
-**_relation_** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen
+**from**| definiert den Sender einer Beziehung im gerichteten Netzwerk. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
+**to**| definiert den Empfänger in ungerichteten Netzwerken. Entspricht ID in der Nodelist. Keine Sonderzeichen, nur ein Kürzel
+**relation** | Verhältnis bzw. Beziehung zwischen Personen oder Organisationen
 _Anführer_ | Chefrolle in der Organisation
 _Mit-Anführer_ | Hohe Rolle in der Organisation
 _Kollegen_ | Zusammenarbeit in Organisation
@@ -18,11 +18,11 @@ _Ex-Partner_ | ehemalige Liebesbeziehung
   |  
   |  
 **nodelist **
-**id **| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
+**id**| eindeutige Identifikation jedes einzelnen Knotens (vertex), der erfasst wird.
 **name** | Name oder Bezeichnung des Knotens.
 **type** | definiert den Beruf der Personen bzw. die Art der Organisationen
 **sector** | definiert das gesellschaftliche Teilsystem wozu der Beruf bzw. die Organisation zuzuordnen ist.
-**NA **| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus..
+**NA**| definiert fehlende Werte, bei der Datenerhebung das Feld einfach leer lassen, R rechnet NAs (missing values) automatisch raus..
   |  
   |  
 
